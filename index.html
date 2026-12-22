@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0c0b12"><meta name="description" content="Painel pessoal para organizar ganhos, gastos, lazer e metas financeiras.">
+  <title>Raiz — Finanças pessoais</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="imports.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Raiz, início"><span class="brand-mark">◈</span><span>raiz<span class="brand-dot">.</span><small>FINANÇAS PESSOAIS</small></span></a>
+      <div class="nav-caption">SEU PLANEJAMENTO</div>
+      <nav id="navigation" aria-label="Navegação principal">
+        <button class="nav-link active" data-page="dashboard"><span>◫</span> Dashboard</button>
+        <button class="nav-link" data-page="ganhos"><span>＋</span> Meus ganhos</button><button class="nav-link" data-page="reserva"><span>◉</span> Reserva</button>
+        <button class="nav-link" data-page="gastos"><span>↘</span> Gerenciar gastos</button>
+        <button class="nav-link" data-page="metas"><span>⌂</span> Metas &amp; lazer</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="side-goal"><span class="overline">FOCO ATUAL</span><strong>Seu dinheiro, seus planos.</strong><div class="side-progress"><i id="sideProgress"></i></div><small id="sideProgressLabel">Metas em andamento</small></div><div class="privacy-note"><span>●</span> Salvo neste dispositivo</div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div><span class="crumb-muted">Meu espaço</span><span class="crumb-sep">/</span><strong id="pageTitle">Dashboard</strong></div><div class="top-actions"><span class="save-state" id="saveState">● Salvo neste dispositivo</span><button class="icon-button" id="exportSummary" aria-label="Exportar resumo financeiro completo" title="Exportar resumo de todas as abas">⇩</button><button class="icon-button" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">◐</button><button class="avatar" data-go="ganhos" title="Editar meus ganhos">R$</button></div></header>
+      <div class="page-content" id="pageContent"></div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script><script src="importers.js"></script>
+</body>
+</html>
